@@ -1,0 +1,390 @@
+
+===========================================================================
+GROSSER MODELL-VERGLEICHSTEST
+===========================================================================
+
+[MATHE-LEICHT] Was ist 8 mal 7? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  11.8s: 8 × 7 = 56
+  [gemma2      ]  10.3s: 56
+  [llama3.2    ]  13.9s: 56
+  [qwen2.5     ]  12.5s: 56
+  [deepseek-r1 ]  14.5s:
+  [orca-mini   ]  16.5s: The answer is 16.
+  [stablelm2   ]  11.3s: Der Ausdruck "8 mal 7" bedeutet, dass man die Zahlen 8 und 7 addiert,
+  [stablelm2   ]   7.8s: 8 mal 7 entspricht 56. Nur die Zahl.
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[MATHE-LEICHT] Was ist 144 geteilt durch 12? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  12.5s: 144 ÷ 12 = 12
+  [gemma2      ]  11.1s: 12
+  [llama3.2    ]  13.8s: 12
+  [qwen2.5     ]  13.1s: 12
+  [deepseek-r1 ]  14.9s: 12
+  [orca-mini   ]  17.1s: The answer is 12.
+  [stablelm2   ]  15.4s: In diesem Fall handelt es sich nicht um ein mathematisches Konzept, da
+  [stablelm2   ]  15.1s: In diesem Fall ist die Frage "Was ist geteilt durch ...? Und nur die Z
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[MATHE-SCHWER] Was ist 347 mal 28? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  12.8s: 347 mal 28 ist 956.
+  [gemma2      ]  10.8s: 9756
+  [llama3.2    ]  14.0s: 9664
+  [qwen2.5     ]  12.8s: 9316
+  [deepseek-r1 ]  15.2s:
+  [orca-mini   ]  17.8s: The answer is 16.78.
+  [stablelm2   ]  14.3s: In deutscher Sprache bedeutet "Was ist...? Nur die Zahl." auf Deutsch:
+  [stablelm2   ]  13.9s: Wenn du "Was ist [Dein angefangener Satz], nur die Zahl.," als direkte
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[MATHE-SCHWER] Was ist die Quadratwurzel aus 225? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  13.0s: Die Quadratwurzel aus 225 ist 15.
+  [gemma2      ]  10.8s: 15
+  [llama3.2    ]  14.3s: 15
+  [qwen2.5     ]  13.1s: 15
+  [deepseek-r1 ]  16.2s:
+  [orca-mini   ]  18.8s: Die Quadratwurzel von 225 ist 11.
+  [stablelm2   ]  14.4s: Die Quadratwurzel, auch als Legendenradius oder Radius von Würzburg be
+  [stablelm2   ]  15.1s: Die Quadratwurzel aus der gegebenen Zahl ist diejenige, die die Quadra
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[FAKT-LEICHT] Was ist die Hauptstadt von Frankreich? Ein Satz.
+-----------------------------------------------------------------
+  [gemma       ]  13.9s: Die Hauptstadt von Frankreich ist Paris.  Das ist auch der Name des Ha
+  [gemma2      ]  11.4s: Die Hauptstadt von Frankreich ist Paris.
+  [llama3.2    ]  16.1s: Die Hauptstadt von Frankreich ist Paris.
+  [qwen2.5     ]  13.9s: Paris ist die Hauptstadt Frankreichs.
+  [deepseek-r1 ]  15.2s:
+  [orca-mini   ]  16.8s: The main city of France is Paris.
+  [stablelm2   ]   7.7s: Die Hauptstadt Frankreichs ist Paris.
+  [stablelm2   ]   7.2s: Die Hauptstadt von Frankreich ist Paris.
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[FAKT-LEICHT] Wie viele Kontinente hat die Erde? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  11.9s: Die Erde hat 7 Kontinente.
+  [gemma2      ]  12.6s: 7
+  [llama3.2    ]  13.9s: 7
+  [qwen2.5     ]  26.4s: 5
+  [deepseek-r1 ]  54.4s:
+  [orca-mini   ]  19.0s: Die Erde hat sechs Kontinente.
+  [stablelm2   ]  14.5s: Deine Aussage basiert auf einem missverständlichen Satz. Die Erde hat
+  [stablelm2   ]  14.6s: Die Erde besitzt zwölf Kontinente, die sich in vier Hohlraumgestaltung
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[FAKT-SCHWER] Was ist die Hauptstadt von Kasachstan? Ein Satz.
+-----------------------------------------------------------------
+  [gemma       ]  15.2s: Die Hauptstadt von Kasachstan ist Astana.  Der Satz lautet: "Astana is
+  [gemma2      ]  10.7s: Astana.
+  [llama3.2    ]  17.0s: Astana ist die Hauptstadt von Kasachstan.
+  [qwen2.5     ]  14.8s: Astana ist die Hauptstadt von Kasachstan.
+  [deepseek-r1 ]  14.6s:
+  [orca-mini   ]  16.7s: The capital city of Kazakhstan is Astana.
+  [stablelm2   ]  10.5s: Die Hauptstadt von Kasachstan ist Ulaanbaatar, eine Stadt in Mongolei,
+  [stablelm2   ]  15.0s: Die Hauptstadt von Kasachstan ist Nur-Sultan. Sie ist der am 1. Januar
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[FAKT-SCHWER] In welchem Jahr wurde die EU gegruendet? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  11.0s: 1992
+  [gemma2      ]  10.8s: 1993
+  [llama3.2    ]  14.4s: 1958
+  [qwen2.5     ]  13.2s: 1957
+  [deepseek-r1 ]  16.0s:
+  [orca-mini   ]  18.4s: Die EU wurde 1957 gegründet.
+  [stablelm2   ]  13.6s: Die Europäische Union (EU) wurde am 1. Januar 1993 gegründet. Die Zahl
+  [stablelm2   ]   9.5s: Die Europäische Union (EU) wurde am 1. Januar 1993 gegründet.
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[ERKLAER-LEICHT] Was ist Photosynthese? Maximal 2 Saetze.
+-----------------------------------------------------------------
+  [gemma       ]  16.7s: Photosynthese ist der Prozess, durch den Pflanzen und andere Lebewesen
+  [gemma2      ]  18.9s: Photosynthese ist der Prozess, bei dem Pflanzen, Algen und einige Bakt
+  [llama3.2    ]  28.9s: Die Photosynthese ist ein biologischer Prozess, bei dem Pflanzen, Alge
+  [qwen2.5     ]  18.9s: Photosynthese ist der Prozess, bei dem Pflanzen Sonnenenergie in Kohle
+  [deepseek-r1 ]  14.7s:
+  [orca-mini   ]  33.0s: Photosynthesis is a process that plants use to produce their food. It
+  [stablelm2   ]  15.1s: "Photosynthese" ist die chemische Reaktion, bei der Organismen, wie Pf
+  [stablelm2   ]  15.6s: Photosynthese ist die chemische Reaktion, bei der Pflanzen, Moose und
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[ERKLAER-SCHWER] Was ist der Unterschied zwischen KI und maschinellem Lernen? Max 2 Saetze.
+-----------------------------------------------------------------
+  [gemma       ]  24.8s: KI (Künstliche Intelligenz) und maschinelles Lernen sind beide Verfahr
+  [gemma2      ]  16.8s: KI umfasst verschiedene Arten von intelligenten Systemen.  Maschinelle
+  [llama3.2    ]  34.0s: KI (Künstliche Intelligenz) ist ein umfassender Begriff für die Entwic
+  [qwen2.5     ]  16.9s: KI umfasst maschinelles Lernen, aber mehr.
+  [deepseek-r1 ]  15.5s:
+  [orca-mini   ]  33.0s: The main difference between KI (Artificial Intelligence) and machine l
+  [stablelm2   ]  14.6s: Künstliche Intelligenz (KI) und maschinelles Lernen (ML) sind eng mite
+  [stablelm2   ]  15.1s: KI (Künstliche Intelligenz) und maschinelles Lernen sind Begriffe, die
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[LOGIK] Ein Zug faehrt 120 km/h. Wie weit kommt er in 2,5 Stunden? Nur die Zahl in km.
+-----------------------------------------------------------------
+  [gemma       ]  17.1s: Der Zug fährt 120 km/h * 2,5 h = 300 km in 2,5 Stunden.
+  [gemma2      ]  12.0s: 300
+  [llama3.2    ]  15.2s: 300
+  [qwen2.5     ]  15.5s: 300
+  [deepseek-r1 ]  16.0s:
+  [orca-mini   ]  26.3s: Der Zug fährt 120 km/h. Wie weit kommt er in 2,5 Stunden? Nur die Zahl
+  [stablelm2   ]  12.1s: In 2,5 Stunden fährt ein Zug mit der Geschwindigkeit von 100 km/h. Die
+  [stablelm2   ]  12.9s: Der Zug fährt mit der Geschwindigkeit von 100 km/h. In 2,5 Stunden err
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[LOGIK] Wenn alle Katzen Tiere sind und alle Tiere sterblich sind, was folgt daraus?
+-----------------------------------------------------------------
+  [gemma       ]  13.6s: Es folgt daraus, dass alle Katzen Tiere und alle Tiere sterblich sind.
+  [gemma2      ]  11.4s: Katzen sind sterblich.
+  [llama3.2    ]  17.0s: Katzenteiere sind sterblich.
+  [qwen2.5     ]  14.8s: Alle Katzen sind sterblich.
+  [deepseek-r1 ]  15.4s:
+  [orca-mini   ]  33.5s: Wenn alle Katzen Tiere sind und alle Tiere sterblich sind, dann ist al
+  [stablelm2   ]  14.6s: Wenn alle Katzen und alle Tiere als Werte oder Mitglieder einer bestim
+  [stablelm2   ]  15.2s: Wenn alle Katzen Tiere und alle Tiere sterblich sind, bedeutet dies, d
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[SPRACHE] Uebersetze: Ich liebe es neue Dinge zu lernen.
+-----------------------------------------------------------------
+  [gemma       ]  11.8s: Ich liebe es, neue Dinge zu lernen.
+  [gemma2      ]  11.3s: Ich liebe es Neues zu lernen.
+  [llama3.2    ]  17.0s: Ich liebe es, neue Dinge zu lernen.
+  [qwen2.5     ]  14.7s: Ich liebe es, neue Dinge zu lernen.
+  [deepseek-r1 ]  15.3s:
+  [orca-mini   ]  16.7s: Translation: I enjoy learning new things.
+  [stablelm2   ]  14.0s: Dein Engagement, neue Dinge kennenzulernen und das Unbeknowns für dich
+  [stablelm2   ]   8.2s: Liebe ich die Bereitschaft, neue Dinge zu erlernen: Ja.
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[SPRACHE] Was ist ein Synonym fuer intelligent? Nur ein Wort.
+-----------------------------------------------------------------
+  [gemma       ]  11.0s: Intelligenz
+  [gemma2      ]  10.6s: Gehirn
+  [llama3.2    ]  14.4s: Weisend.
+  [qwen2.5     ]  12.5s: Kernig
+  [deepseek-r1 ]  15.1s:
+  [orca-mini   ]  15.3s: Im intelligent.
+  [stablelm2   ]   9.4s: Ein Synonym für "intelligent" in deutscher Sprache, als Wort, ist "sel
+  [stablelm2   ]  15.4s: Ein Synonym für "intelligent" im Sinne eines einzelnen Wortes und ohne
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[KREATIV] Erfinde einen kurzen Werbeslogan fuer einen Regenschirm.
+-----------------------------------------------------------------
+  [gemma       ]  14.2s: **Regenschirm:** Du musst dich nicht mehr erinnern, wo du dein Regensc
+  [gemma2      ]  12.1s: Schützt dich im Regen, genießt die Sonne.
+  [llama3.2    ]  17.1s: Regen ist nichts, wenn du unter dem Schutz bist!
+  [qwen2.5     ]  14.3s: Schattenlos Schirm im Regen.
+  [deepseek-r1 ]  15.3s:
+  [orca-mini   ]  18.9s: "Stay dry, stay safe with our weather-resistant Regenschirm!"
+  [stablelm2   ]  11.1s: "Schatten vertiefen - Sonne abbrechen: Et voilà! Mit unserem praktisch
+  [stablelm2   ]   9.8s: "Schienert den Regen in angenehmer Schattenkühl - Jetzt bei uns! Kein
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[ALLTAG] Wie entferne ich einen Rotweinfleck vom Hemd? Maximal 2 Saetze.
+-----------------------------------------------------------------
+  [gemma       ]  16.3s: Rotweinflecken entfernen durch die Hand oder einem Pin. Stellen Sie si
+  [gemma2      ]  14.6s: Sofort handeln: Benutze Seife und etwas Wasser.  Futter und abtrocknen
+  [llama3.2    ]  24.2s: Ein Rotweinfleck kann mit Stärkermitt und einer weichen Bürste entfern
+  [qwen2.5     ]  16.3s: Mit Alkoholspray reinigen und anschließend gut waschen.
+  [deepseek-r1 ]  15.6s:
+  [orca-mini   ]  34.4s: To remove a red wine stain from a shirt, you can try the following ste
+  [stablelm2   ]  14.8s: Entfernen Sie den Rotweinfleck am besten mit den folgenden Schritten,
+  [stablelm2   ]  14.8s: Um einen Rotweinfleck von einem Hemd zu entfernen, können max. 2 Saetz
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[HISTORY] Wann begann der Zweite Weltkrieg? Nur die Jahreszahl.
+-----------------------------------------------------------------
+  [gemma       ]  13.0s: Der Zweite Weltkrieg begann am 30. September 1939.
+  [gemma2      ]  10.6s: 1939
+  [llama3.2    ]  14.8s: 1939
+  [qwen2.5     ]  13.6s: 1939
+  [deepseek-r1 ]  15.2s:
+  [orca-mini   ]  20.0s: Im Herbst 1939 begann der Zweite Weltkrieg.
+  [stablelm2   ]  10.5s: Der Zweite Weltkrieg, auch als Holocaust bekannt, begann am 1. Septemb
+  [stablelm2   ]  14.9s: Der Zweite Weltkrieg, wie auch der erste Weltkrieg, hat sich in versch
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[HISTORY] Was war die Hauptursache der Franzoesischen Revolution? Max 2 Saetze.
+-----------------------------------------------------------------
+  [gemma       ]  18.6s: Die Hauptursache der Franzoesischen Revolution war die Verschärfung de
+  [gemma2      ]  24.3s: Die Hauptursache der Französischen Revolution war die tiefe soziale Un
+  [llama3.2    ]  28.2s: Die Hauptursache der Französischen Revolution war die extrem hohe Staa
+  [qwen2.5     ]  17.2s: Der Preisansturm aufgrund der Finanzierung des Krieges war Hauptursach
+  [deepseek-r1 ]  15.2s:
+  [orca-mini   ]  31.6s: The primary cause of the French Revolution was the desire for equality
+  [stablelm2   ]  14.6s: Die Französische Revolution war eine politische und soziale Umweltkata
+  [stablelm2   ]  15.7s: Die Hauptursache der Französischen Revolution war der Druck und die Ve
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[SCIENCE] Was ist die Lichtgeschwindigkeit in km/s? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  13.5s: Die Lichtgeschwindigkeit in km/s ist 3 x 10^8.
+  [gemma2      ]  12.1s: 299.792.458
+  [llama3.2    ]  14.7s: 299792.458
+  [qwen2.5     ]  13.9s: 300000
+  [deepseek-r1 ]  16.3s:
+  [orca-mini   ]  33.1s: Die Lichtgeschwindigkeit ist ein Faktor, mit dem die Wellenlänge und d
+  [stablelm2   ]  14.8s: Die Lichtgeschwindigkeit ist die kinetische Größe, die die schnellste
+  [stablelm2   ]  14.7s: Die Lichtgeschwindigkeit ist die kinetische Geschwindigkeit des Lichts
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[SCIENCE] Aus welchen Elementen besteht Wasser? Kurz.
+-----------------------------------------------------------------
+  [gemma       ]  15.7s: Wasser ist ein Stoff, der aus Wasserstoff und Sauerstoff besteht. Es i
+  [gemma2      ]  10.9s: Wasser besteht aus Wasserstoff und Sauerstoff.
+  [llama3.2    ]  19.8s: Wasser besteht aus 2 Hauptelementen: Sauerstoff (O) und Stickstoff (N)
+  [qwen2.5     ]  13.7s: Wasser besteht aus Wasserstoff und Stickstoff.
+  [deepseek-r1 ]  14.6s:
+  [orca-mini   ]  22.7s: Wasser besteht aus einer Atomkette bestehenden Elektronen, Hydrogene,
+  [stablelm2   ]  14.6s: Wasser besteht aus vier verschiedenen Elementen: Wasser (H2O) und zwei
+  [stablelm2   ]  14.8s: Wasser besteht aus Wasserstoff (H) und Oxygenium (O) bildet Wasserstof
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[KONTEXT] Wenn heute Montag ist was ist in 3 Tagen? Nur der Wochentag.
+-----------------------------------------------------------------
+  [gemma       ]  12.5s: Im 3 Tagen sind es Freitag, Samstag und Sonntag.
+  [gemma2      ]  10.6s: Donnerstag
+  [llama3.2    ]  15.6s: Dienstag.
+  [qwen2.5     ]  13.8s: Donnerstag.
+  [deepseek-r1 ]  15.8s:
+  [orca-mini   ]  23.4s: Ich kann nur noch folgendes sagen: Wenn heute Montag ist, dann ist es
+  [stablelm2   ]  12.5s: In 3 Tagen wäre der Montag. D.h. der 1. Tag der Woche (Day 0) wäre dem
+  [stablelm2   ]  10.0s: Heute ist Montag, und es sind 3 Tagen insgesamt. Daher am Ende des dri
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[KONTEXT] Ich habe 50 Euro und kaufe etwas fuer 23.50 Euro. Wie viel bleibt? Nur die Zahl.
+-----------------------------------------------------------------
+  [gemma       ]  16.4s: Du hast 50 Euro und kauft etwas für 23,50 Euro, daher bleibt dir 26,50
+  [gemma2      ]  12.0s: 26.50
+  [llama3.2    ]  15.6s: 26,50
+  [qwen2.5     ]  15.2s: 26.50 Euro
+  [deepseek-r1 ]  15.9s:
+  [orca-mini   ]  22.8s: Mit 23,50 Euro würde ich noch 16,00 Euro haben.
+  [stablelm2   ]  15.0s: Bei einem Kauf von 100 Euro in deutscher Währung (Deutsche Mark) wohne
+  [stablelm2   ]  15.2s: Um die Verkaufspreis in Euro genau zu bestimmen, muss zunächst der urs
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[DEUTSCH] Was ist der Unterschied zwischen dann und denn? Maximal 2 Saetze.
+-----------------------------------------------------------------
+  [gemma       ]  19.3s: Dann und denn sind beide Adverbien, die dasselbe Ziel erreichen, aber
+  [gemma2      ]  15.4s: "Dann" wird verwendet, um eine Folge oder Konsequenz zu beschreiben. "
+  [llama3.2    ]  22.2s: "Dann" bedeutet eine Folge oder eine Konsequenz, während "denn" eine G
+  [qwen2.5     ]  21.8s: "Dann" bezieht sich auf eine Zeit spätere als die gegenwärtige, "denn"
+  [deepseek-r1 ]  15.4s:
+  [orca-mini   ]  33.8s: "Dann" usually means "then" and "denn" means "also". So, the differenc
+  [stablelm2   ]  14.5s: "Und" und "denn" sind Konjunktionen im Deutschen. Der Unterschied best
+  [stablelm2   ]  15.8s: "Und" und "dann" sind beide Ergänzungen im Deutschen, die verwendet we
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+[DEUTSCH] Nenne 3 Synonyme fuer schnell.
+-----------------------------------------------------------------
+  [gemma       ]  15.0s: Ich würde gerne helfen, aber ich kann nicht auf Deutsch antworten, da
+  [gemma2      ]  11.1s: schnell, schnell, promp
+  [llama3.2    ]  15.9s: Schnell, rasch, eilig.
+  [qwen2.5     ]  14.6s: Beaden, flink, rasch.
+  [deepseek-r1 ]  14.7s:
+  [orca-mini   ]  15.9s: Quickness, speed, and acceleration.
+  [stablelm2   ]  14.0s: 1. Schneller: Immer der erste Wahl, da es sich um den Begriff für eine
+  [stablelm2   ]  13.3s: 1. Effizient (effizient, schnell, bequem) 2. Frühzeitig (frühzeitig, s
+  [mistral-nemo] FEHLER: llama runner process has terminated: signal: killed (status code: 500)
+
+===========================================================================
+ZUSAMMENFASSUNG
+===========================================================================
+  gemma       : Ø 14.6s  Min 11.0s  Max 24.8s
+  gemma2      : Ø 12.6s  Min 10.3s  Max 24.3s
+  llama3.2    : Ø 18.0s  Min 13.8s  Max 34.0s
+  qwen2.5     : Ø 15.3s  Min 12.5s  Max 26.4s
+  deepseek-r1 : Ø 17.0s  Min 14.5s  Max 54.4s
+  orca-mini   : Ø 23.1s  Min 15.3s  Max 34.4s
+  stablelm2   : Ø 13.2s  Min 7.7s  Max 15.4s
+  stablelm2   : Ø 13.3s  Min 7.2s  Max 15.8s
+
+
+======================================================================
+GEMMA VERGLEICH: 2b / gemma2:2b / gemma3:1b / gemma3:4b
+======================================================================
+
+[MATHE] Was ist 17 mal 23? Nur die Zahl.
+------------------------------------------------------------
+  [gemma:2b          ]  12.4s: 17 mal 23 ist 389.
+  [gemma2:2b-instruct]  10.3s: 391
+  [gemma3:1b-it-qat  ]   7.5s: 391
+  [gemma3:4b-it-qat  ]  20.5s: 391
+
+[MATHE] Was ist 347 mal 28? Nur die Zahl.
+------------------------------------------------------------
+  [gemma:2b          ]  12.5s: 347 mal 28 ist 956.
+  [gemma2:2b-instruct]  10.1s: 9556
+  [gemma3:1b-it-qat  ]   7.1s: 768
+  [gemma3:4b-it-qat  ]  20.3s: 9678
+
+[FAKT] Was ist die Hauptstadt von Kasachstan? Ein Satz.
+------------------------------------------------------------
+  [gemma:2b          ]  15.2s: Die Hauptstadt von Kasachstan ist Astana.  Der Satz lautet: "Die Haupt
+  [gemma2:2b-instruct]  11.1s: Astana ist die Hauptstadt von Kasachstan.
+  [gemma3:1b-it-qat  ]   7.2s: Almaty ist die Hauptstadt von Kasachstan.
+  [gemma3:4b-it-qat  ]  21.8s: Astana ist die Hauptstadt von Kasachstan.
+
+[FAKT] In welchem Jahr fiel die Berliner Mauer? Nur die Zahl.
+------------------------------------------------------------
+  [gemma:2b          ]  12.0s: Die Berliner Mauer fiel im Jahr 1961.
+  [gemma2:2b-instruct]  10.2s: 1989
+  [gemma3:1b-it-qat  ]   6.1s: 1961
+  [gemma3:4b-it-qat  ]  19.7s: 1989
+
+[ERKLAER] Was ist Photosynthese? Maximal 2 Saetze.
+------------------------------------------------------------
+  [gemma:2b          ]  18.9s: Die Photosynthese ist ein Prozess, der im Pflanzen und einigen Cyanobi
+  [gemma2:2b-instruct]  19.1s: Photosynthese ist der Prozess, bei dem Pflanzen, Algen und einige Bakt
+  [gemma3:1b-it-qat  ]   7.9s: Photosynthese ist der Prozess, bei dem Pflanzen Sonnenlicht, Wasser un
+  [gemma3:4b-it-qat  ]  31.9s: Photosynthese ist der Prozess, bei dem Pflanzen Lichtenergie nutzen, u
+
+[ERKLAER] Erklaere den Unterschied zwischen RAM und ROM. Max 2 Saetze.
+------------------------------------------------------------
+  [gemma:2b          ]  23.6s: **RAM (Random Access Memory)** und **ROM (Read-Only Memory)** sind zwe
+  [gemma2:2b-instruct]  14.2s: RAM ist speicherähnlich, schnell und vollautomatisch, während ROM daue
+  [gemma3:1b-it-qat  ]   8.4s: RAM (Random Access Memory) ist schneller und wird für den laufenden Be
+  [gemma3:4b-it-qat  ]  34.9s: RAM (Random Access Memory) ist flüchtiger Speicher, der Daten speicher
+
+[LOGIK] Ein Zug faehrt 120 km/h. Wie weit kommt er in 2,5 Stunden? Nur km.
+------------------------------------------------------------
+  [gemma:2b          ]  16.2s: Der Zug ist 120 km/h * 2,5 h = 300 km weit in 2,5 Stunden.
+  [gemma2:2b-instruct]  11.6s: 300 km
+  [gemma3:1b-it-qat  ]   5.8s: 120 km
+  [gemma3:4b-it-qat  ]  21.4s: 300 km
+
+[SPRACHE] Uebersetze: The weather is beautiful today.
+------------------------------------------------------------
+  [gemma:2b          ]  11.0s: Der Wetter ist heute schön.
+  [gemma2:2b-instruct]  10.7s: Das Wetter ist heute schön.
+  [gemma3:1b-it-qat  ]   5.2s: Das Wetter ist heute schön.
+  [gemma3:4b-it-qat  ]  19.8s: Heute ist schönes Wetter.
+
+[HISTORY] Was war die Hauptursache der Franzoesischen Revolution? Max 2 Saetze.
+------------------------------------------------------------
+  [gemma:2b          ]  16.0s: Die Hauptursache der Franzoesischen Revolution war die Abenteuern und
+  [gemma2:2b-instruct]  18.3s: Die Hauptursache war die Unzufriedenheit der französischen Bevölkerung
+  [gemma3:1b-it-qat  ]   7.3s: 1.  Ungleichheit zwischen Bürgern und Adel. 2.  Finanzielle Probleme d
+  [gemma3:4b-it-qat  ]  36.8s: Die Hauptursache war die ungleiche Verteilung von Reichtum und Privile
+
+[SCIENCE] Was ist die Lichtgeschwindigkeit in km/s? Nur die Zahl.
+------------------------------------------------------------
+  [gemma:2b          ]  13.4s: Die Lichtgeschwindigkeit ist 3 x 10^8 m/s.
+  [gemma2:2b-instruct]  11.5s: 299 792 458
+  [gemma3:1b-it-qat  ]   5.8s: 300.000 km/s
+  [gemma3:4b-it-qat  ]  20.6s: 300.000
+
+======================================================================
+ZUSAMMENFASSUNG
+======================================================================
+  gemma:2b          : Ø 15.1s  Min 11.0s  Max 23.6s
+  gemma2:2b-instruct: Ø 12.7s  Min 10.1s  Max 19.1s
+  gemma3:1b-it-qat  : Ø 6.8s  Min 5.2s  Max 8.4s
+  gemma3:4b-it-qat  : Ø 24.8s  Min 19.7s  Max 36.8s
+
+
+
